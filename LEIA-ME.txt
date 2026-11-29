@@ -1,0 +1,13 @@
+LillacCam v0.5.1 - codigo aberto (MIT)
+
+1. Extraia todos os arquivos em uma pasta nova.
+2. Copie ffmpeg.exe da versao anterior para essa pasta.
+3. Execute Abrir.cmd. Na primeira abertura, o compilador C# do .NET Framework
+   do Windows cria LillacCam.exe localmente. Depois, use LillacCam.exe direto.
+4. Caso falhe, envie compilacao.log. Guarde a versao 0.5 como alternativa.
+
+O ZIP nao contem executavel pre-compilado nem FFmpeg.
+A migracao ainda precisa de compilacao e teste em Windows.
+Consulte README.md para detalhes, testes e limitacoes.
+
+Se a bandeja falhar, envie %LOCALAPPDATA%\LillacCam\bandeja.log.
