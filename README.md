@@ -20,7 +20,7 @@
 A versão 0.5.1 teve a restauração da janela pela bandeja confirmada pelo usuário no Windows. A compatibilidade com outros computadores e a regressão de todas as funções nesta versão não foram verificadas sistematicamente.
 
 
-Gravador leve para Windows 10/11, anteriormente GPU Recorder Lite. Código aberto sob licença MIT. A nova interface e o controle da gravação são C# / Windows Forms, com o motor de vídeo FFmpeg e captura de áudio WASAPI. Não há dependência de PowerShell, nem replay instantâneo.
+Gravador leve para Windows 10/11. Código aberto sob licença MIT. A nova interface e o controle da gravação são C# / Windows Forms, com o motor de vídeo FFmpeg e captura de áudio WASAPI. Não há dependência de PowerShell, nem replay instantâneo.
 
 ## Primeiro uso
 
@@ -28,10 +28,6 @@ Gravador leve para Windows 10/11, anteriormente GPU Recorder Lite. Código abert
 2. Copie o mesmo `ffmpeg.exe` que funcionou na versão anterior para a pasta que contém `Abrir.cmd`. FFmpeg não está incluído e não é compilado por este projeto. Precisa conter libx264, ddagrab, gdigrab e AAC.
 3. Execute `Abrir.cmd`. Na primeira execução, ele chama `Compilar.cmd` para gerar `LillacCam.exe` com o compilador C# do .NET Framework 4.x instalado no Windows. Depois, abre o gravador e encerra o CMD. Não é necessário Visual Studio nem privilégios de administrador em uma instalação normal do Windows 10/11 com .NET Framework 4.x.
 4. Nas próximas vezes, abra `LillacCam.exe` diretamente. Se modificar os fontes, feche o gravador e execute `Compilar.cmd` novamente. Se falhar, envie `compilacao.log`. O ZIP contém os fontes, não um EXE pré-compilado.
-
-## Perfil de referência
-
-Testado pelo usuário nas versões anteriores em iMac 21,5" 2011, 16 GB RAM, AMD Radeon HD 6750M e Windows 10 LTSC: Full HD 1920×1080, 30 FPS, H.264 libx264, CRF 15, preset ultrafast, 2 threads, sem perda perceptível de desempenho no Roblox. Estes são os padrões da versão 0.5; o método padrão é DirectX (ddagrab), com GDI como alternativa. A codificação continua pela CPU, não por hardware AMF. O modo Nativa não redimensiona, e os demais preservam proporção e usam bicúbico. O áudio começa desativado se não houver preferências anteriores.
 
 | Modo | Preset | CRF |
 | --- | --- | --- |
